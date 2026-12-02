@@ -8,7 +8,15 @@ const byFile: Record<string, string> = Object.fromEntries(
 // Exact category match first, then any category with the same subcategory name (for admin-added categories).
 export function subcategoryImage(categorySlug: string, name: string): string | undefined {
   const sub = toSlug(name);
-  const aliases: Record<string,string> = {"land-and-plots-for-sale":"land", "jewellery":"jewellery", "apartments-for-sale":"apartments-for-sale"};
+  const aliases: Record<string,string> = {
+    "land-and-plots-for-sale":"land", "jewellery":"jewellery", "apartments-for-sale":"apartments-for-sale",
+    "bed-mattresses":"beds", "home-decor":"d-cor", "beverages-honey":"beverages",
+    "horticulture-floriculture":"produce", "cash-industrial-crops":"produce", "vet-agrovet":"animal-feed",
+    "ladies-spa":"salon-equipment", "men-spa":"salon-equipment", "building-suppliers":"building-materials",
+    "windows-vents":"building-materials", "shoes-clothing":"shoes", "livestock-poultry":"farm-animals",
+    "aquaculture-apiculture":"farm-animals", "birds-horses":"birds", "bees":"farm-animals",
+    "airbnb":"short-lets", "hotels-transfers":"short-lets"
+  };
   const key=aliases[sub] ?? sub;
   return byFile[`${categorySlug}-${key}`] ?? Object.entries(byFile).find(([k]) => k.endsWith(`-${key}`))?.[1];
 }
