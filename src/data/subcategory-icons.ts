@@ -10,6 +10,12 @@ import {
 } from "lucide-react";
 
 const rules: [RegExp, LucideIcon][] = [
+  [/horticulture|floriculture/i, Flower2], [/cash.*industrial crops/i, Wheat], [/vet.*agrovet/i, Stethoscope],
+  [/ladies.*spa|men.*spa/i, Sparkles], [/building.*suppliers|windows.*vents/i, BrickWall],
+  [/bed.*mattress/i, BedDouble], [/home decor/i, Palette], [/beverages.*honey/i, CupSoda],
+  [/shoes.*clothing/i, Shirt], [/livestock.*poultry/i, Beef], [/aquaculture.*apiculture/i, Trees],
+  [/birds.*horses/i, Bird], [/\bbees\b/i, Flower2], [/airbnb|short lets/i, House], [/hotels.*transfers/i, Hotel],
+  [/clearing.*forwarding/i, Truck],
   [/vehicle parts|parts/i, Cog], [/motorcycle/i, Bike], [/bus/i, Bus], [/truck/i, Truck], [/heavy machinery/i, Construction],
   [/boat/i, Ship], [/mobility aid/i, Accessibility], [/personal mobility/i, Zap], [/car services|repairs/i, Wrench], [/^cars$/i, Car],
   [/houses/i, House], [/apartment/i, Building], [/^land$/i, Trees], [/commercial$/i, Store], [/short let/i, BedDouble], [/property services/i, Briefcase],
