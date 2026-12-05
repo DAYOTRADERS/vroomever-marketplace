@@ -3,7 +3,15 @@
     <linearGradient id="hive" x1="105" y1="165" x2="294" y2="380" gradientUnits="userSpaceOnUse"><stop stop-color="#F8D27D"/><stop offset="1" stop-color="#C47A3F"/></linearGradient>
     <linearGradient id="honey" x1="301" y1="286" x2="412" y2="408" gradientUnits="userSpaceOnUse"><stop stop-color="#FFD66F"/><stop offset="1" stop-color="#D98A32"/></linearGradient>
     <filter id="shade" x="65" y="394" width="379" height="66" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="11"/></filter>
-  </defs>
+    <filter id="materialTexture" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.62" numOctaves="2" seed="46" result="grain"/>
+    <feColorMatrix in="grain" type="saturate" values="0" result="monochrome"/>
+    <feComponentTransfer in="monochrome" result="softGrain"><feFuncA type="table" tableValues="0 0.10"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="softGrain" mode="soft-light" result="texturedSurface"/>
+    <feComposite in="texturedSurface" in2="SourceAlpha" operator="in"/>
+  </filter>
+</defs>
+  <g filter="url(#materialTexture)">
   <ellipse cx="256" cy="423" fill="#51452C" fill-opacity=".18" filter="url(#shade)" rx="142" ry="13"/>
   <path d="M128 183c0-21 34-38 76-38s76 17 76 38v25c0 21-34 38-76 38s-76-17-76-38v-25Z" fill="url(#hive)" stroke="#A56836" stroke-width="6"/>
   <path d="M117 220c0-21 39-38 87-38s87 17 87 38v29c0 21-39 38-87 38s-87-17-87-38v-29Z" fill="url(#hive)" stroke="#A56836" stroke-width="6"/>
@@ -23,4 +31,5 @@
     <circle cx="8" cy="-3" r="3" fill="#2D332F"/>
   </g>
   <path d="M97 383c16-15 31-15 47 0m195-1c13-14 26-14 39 0" stroke="#58906A" stroke-width="7" stroke-linecap="round"/>
+  </g>
 </svg>

@@ -1,7 +1,7 @@
 // 3D category artwork, keyed by category slug.
-const files = import.meta.glob("@/assets/categories/*.{png,svg}", { eager: true, import: "default" }) as Record<string, string>;
+const files = import.meta.glob("@/assets/categories/*.{png,svg,jpg,jpeg}", { eager: true, import: "default" }) as Record<string, string>;
 export const categoryImages: Record<string, string> = Object.fromEntries(
-  Object.entries(files).map(([path, url]) => [path.split("/").pop()!.replace(/\.(png|svg)$/, ""), url]),
+  Object.entries(files).map(([path, url]) => [path.split("/").pop()!.replace(/\.(png|svg|jpe?g)$/, ""), url]),
 );
 
 // Finds artwork for admin-added categories whose slug differs, by matching words in the slug or name.
