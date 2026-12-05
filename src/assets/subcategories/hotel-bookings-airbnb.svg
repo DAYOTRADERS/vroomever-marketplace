@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="house" x1="125" y1="160" x2="374" y2="395" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF4E0"/><stop offset="1" stop-color="#D6B38D"/></linearGradient>
+    <linearGradient id="roof" x1="112" y1="111" x2="387" y2="211" gradientUnits="userSpaceOnUse"><stop stop-color="#BB7051"/><stop offset="1" stop-color="#743F3C"/></linearGradient>
+    <linearGradient id="window" x1="178" y1="222" x2="325" y2="331" gradientUnits="userSpaceOnUse"><stop stop-color="#E9FBFF"/><stop offset="1" stop-color="#70AEBB"/></linearGradient>
+    <filter id="shade" x="77" y="381" width="357" height="71" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <ellipse cx="255" cy="416" fill="#3C4B50" fill-opacity=".2" filter="url(#shade)" rx="132" ry="15"/>
+  <path d="m89 214 167-115 167 115-19 25-148-101-148 101-19-25Z" fill="url(#roof)"/>
+  <path d="M125 218 256 128l132 90v181H125V218Z" fill="url(#house)" stroke="#A58263" stroke-width="5"/>
+  <path d="M165 245h68v82h-68zM279 245h68v82h-68z" fill="url(#window)" stroke="#855F4B" stroke-width="6"/>
+  <path d="M199 246v80m-32-40h64m80-40v80m-32-40h64" stroke="#F8F3E9" stroke-width="6"/>
+  <path d="M225 335h62v64h-62z" fill="#795344" stroke="#855F4B" stroke-width="5"/>
+  <circle cx="273" cy="369" r="3.5" fill="#F4C56F"/>
+  <path d="M120 399h272" stroke="#A58263" stroke-width="7"/>
+  <path d="M103 401c19-20 37-20 56 0m194 0c19-20 37-20 56 0" stroke="#56856B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M92 402h328" stroke="#E3D0B3" stroke-width="10" stroke-linecap="round"/>
+  <path d="M256 77c-20 25-29 44-27 56 2 14 13 22 27 22 15 0 26-9 27-23 1-13-8-32-27-55Z" fill="#D87968"/>
+  <path d="M246 126c0-6 4-10 10-10s10 4 10 10" stroke="#FFF1DD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M246 127v10h20v-10" stroke="#FFF1DD" stroke-width="5" stroke-linejoin="round"/>
+</svg>

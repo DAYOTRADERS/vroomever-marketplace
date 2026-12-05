@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bottle" x1="101" y1="217" x2="217" y2="393" gradientUnits="userSpaceOnUse"><stop stop-color="#E8A6B7"/><stop offset="1" stop-color="#AE617F"/></linearGradient>
+    <linearGradient id="jar" x1="278" y1="272" x2="400" y2="385" gradientUnits="userSpaceOnUse"><stop stop-color="#E9D1A8"/><stop offset="1" stop-color="#B6966B"/></linearGradient>
+    <filter id="shade" x="54" y="395" width="404" height="66" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="11"/></filter>
+  </defs>
+  <ellipse cx="256" cy="423" fill="#4B3C45" fill-opacity=".17" filter="url(#shade)" rx="151" ry="13"/>
+  <path d="M135 211h59v34h-59z" fill="#A65E76"/>
+  <path d="M123 243h83v139c0 15-12 27-27 27h-29c-15 0-27-12-27-27V243Z" fill="url(#bottle)" stroke="#A65E76" stroke-width="6"/>
+  <path d="M143 275h43v47h-43z" fill="#F7E5E5" fill-opacity=".8"/>
+  <path d="M155 286h19v26h-19z" fill="#D689A0"/>
+  <path d="M296 236h83v33h-83z" fill="#C6A777" stroke="#9E8159" stroke-width="5"/>
+  <path d="M281 268h113v104c0 16-13 29-29 29h-55c-16 0-29-13-29-29V268Z" fill="url(#jar)" stroke="#9E8159" stroke-width="6"/>
+  <path d="M300 293h74v51h-74z" fill="#F8F0DF" stroke="#C2A97D" stroke-width="4"/>
+  <path d="M337 299c-16 18-18 29 0 39 18-10 16-21 0-39Z" fill="#D995A6"/>
+  <path d="M243 173c18-35 50-42 81-22m-83 33c28-17 54-16 79 4m-93 2c-3-43 10-72 39-88" stroke="#7C9C81" stroke-width="8" stroke-linecap="round"/>
+  <path d="M267 114c-18-17-20-34-6-49 17 12 20 29 6 49Zm23 8c5-23 20-34 42-31 0 20-14 31-42 31Zm-29 20c-25-7-35-21-30-42 21 3 31 17 30 42Z" fill="#8AB28E"/>
+  <path d="M239 202c20-18 41-18 61 0-20 18-41 18-61 0Z" fill="#DDA2AC"/>
+  <path d="M261 196c9-16 19-17 29-2" stroke="#FFF4E7" stroke-width="4" stroke-linecap="round"/>
+</svg>

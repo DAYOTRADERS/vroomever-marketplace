@@ -1,0 +1,1 @@
+& "C:\Tools\jadx\bin\jadx-gui.bat" "C:\ExnessStudy\extracted\base.apk"

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="tank" x1="96" y1="118" x2="402" y2="404" gradientUnits="userSpaceOnUse"><stop stop-color="#E9FAF6" stop-opacity=".88"/><stop offset="1" stop-color="#82C8D2" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="fish" x1="178" y1="210" x2="330" y2="304" gradientUnits="userSpaceOnUse"><stop stop-color="#FFCE76"/><stop offset="1" stop-color="#E4784D"/></linearGradient>
+    <linearGradient id="water" x1="105" y1="310" x2="395" y2="379" gradientUnits="userSpaceOnUse"><stop stop-color="#74D3D7"/><stop offset="1" stop-color="#3B91AE"/></linearGradient>
+    <filter id="shade" x="65" y="390" width="382" height="65" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="11"/></filter>
+  </defs>
+  <ellipse cx="256" cy="419" fill="#315458" fill-opacity=".18" filter="url(#shade)" rx="143" ry="13"/>
+  <path d="M106 137c0-15 12-27 27-27h246c15 0 27 12 27 27v242c0 15-12 27-27 27H133c-15 0-27-12-27-27V137Z" fill="url(#tank)" stroke="#609CA4" stroke-width="8"/>
+  <path d="M116 305c38-14 61 12 98 0 39-12 62 12 102 0 33-10 54 8 82 1v70H116v-71Z" fill="url(#water)"/>
+  <path d="M118 305c35-13 58 13 96 1s63 12 101 0 58 8 83 1" stroke="#DBFAF1" stroke-width="6"/>
+  <path d="M168 255c22-35 88-47 129-19 18 13 25 37 11 56-23 31-89 40-128 15-20-13-25-33-12-52Z" fill="url(#fish)" stroke="#C56646" stroke-width="5"/>
+  <path d="m300 256 53-34-4 73-49-25Z" fill="#D9654C" stroke="#C56646" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m225 231 22-26 18 30m-35 67 22 22 18-24" fill="#F2A65D" stroke="#C56646" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="194" cy="257" r="6" fill="#253F4A"/><circle cx="196" cy="255" r="2" fill="#FFF"/>
+  <path d="M145 370c10-21 20-21 30 0m22 0c10-30 20-30 30 0m134 0c10-26 20-26 30 0" stroke="#358D67" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="346" cy="183" r="8" fill="#F7FEF7" fill-opacity=".9"/><circle cx="365" cy="220" r="5" fill="#F7FEF7" fill-opacity=".9"/>
+  <path d="M151 115V92m209 23V92" stroke="#609CA4" stroke-width="9" stroke-linecap="round"/>
+</svg>

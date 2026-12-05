@@ -27,7 +27,7 @@ export const categories: Category[] = [
   { slug: "commercial-equipment", name: "Commercial Equipment", icon: Building2, subcategories: ["Restaurant Equipment", "Medical Equipment", "Printing", "Retail Equipment", "Industrial Tools"] },
   { slug: "business-industry", name: "Business & Industry", icon: Factory, subcategories: ["Manufacturing", "Agriculture", "Office Equipment", "Wholesale", "Business Sales"] },
   { slug: "babies-kids", name: "Babies & Kids", icon: Baby, subcategories: ["Baby Clothing", "Toys", "Prams", "Kids Furniture", "School Supplies", "Maternity", "Shoes & Clothing"] },
-  { slug: "animals-pets", name: "Animals & Pets", icon: Cat, subcategories: ["Livestock & Poultry", "Aquaculture & Apiculture", "Dogs", "Cats", "Birds & Horses", "Pet Food", "Pet Services", "Bees"] },
+  { slug: "animals-pets", name: "Animals & Pets", icon: Cat, subcategories: ["Livestock & Poultry", "Aquaculture & Fish", "Dogs", "Cats", "Birds & Horses", "Pet Food", "Pet Services", "Apiculture & Bees"] },
   { slug: "leisure-sports", name: "Leisure & Sports", icon: Dumbbell, subcategories: ["Sports Equipment", "Musical Instruments", "Books", "Gaming", "Camping", "Collectibles"] },
   { slug: "jobs", name: "Jobs", icon: BriefcaseBusiness, subcategories: ["Technology", "Sales", "Hospitality", "Healthcare", "Remote Work"] },
   { slug: "services", name: "Services", icon: HeartPulse, subcategories: ["Cleaning", "Transport", "Photography", "Events", "Tutoring", "Health & Wellness", "Professional", "Clearing and Forwarding"] },

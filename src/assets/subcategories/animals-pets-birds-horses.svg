@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="horse" x1="99" y1="139" x2="318" y2="392" gradientUnits="userSpaceOnUse"><stop stop-color="#B98562"/><stop offset="1" stop-color="#704739"/></linearGradient>
+    <linearGradient id="bird" x1="308" y1="166" x2="425" y2="276" gradientUnits="userSpaceOnUse"><stop stop-color="#74B1A2"/><stop offset="1" stop-color="#397B79"/></linearGradient>
+    <filter id="shade" x="53" y="398" width="408" height="65" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="11"/></filter>
+  </defs>
+  <ellipse cx="255" cy="424" fill="#443A35" fill-opacity=".17" filter="url(#shade)" rx="151" ry="12"/>
+  <path d="M137 323c-15-25-23-55-20-92l14-78c3-17 18-29 36-27l39 6c27 4 44 26 43 53l-2 49c22 20 34 45 39 77l15 75H177l-40-63Z" fill="url(#horse)" stroke="#654237" stroke-width="6"/>
+  <path d="m143 173-12-47 43 29m47-18 31-43 4 62" fill="#8F5A45" stroke="#654237" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M131 171c26-20 56-23 91-8m-88 30c30-13 59-15 86-5m-89 27c27-9 54-10 78-3" stroke="#E1B38B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="197" cy="197" r="5" fill="#2B2927"/>
+  <path d="M130 316c31 14 67 15 105 3" stroke="#D6B38F" stroke-width="7"/>
+  <path d="M180 369v44m87-45v45" stroke="#674638" stroke-width="11" stroke-linecap="round"/>
+  <path d="M332 220c-7-38 16-67 53-69 38-2 65 21 63 55-2 32-29 55-64 54l-44 34 7-43c-8-8-13-18-15-31Z" fill="url(#bird)" stroke="#356B6B" stroke-width="6"/>
+  <path d="M444 214 479 225l-35 16" fill="#E5AD5D"/>
+  <circle cx="418" cy="204" r="5" fill="#293735"/>
+  <path d="M358 265v37m36-38v38" stroke="#9A714F" stroke-width="6"/>
+  <path d="M334 306h87" stroke="#8F6748" stroke-width="7" stroke-linecap="round"/>
+  <path d="m370 301-9 15m30-15 9 15" stroke="#8F6748" stroke-width="5" stroke-linecap="round"/>
+</svg>

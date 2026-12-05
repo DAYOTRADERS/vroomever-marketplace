@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="sack" x1="115" y1="252" x2="286" y2="412" gradientUnits="userSpaceOnUse"><stop stop-color="#E3C58C"/><stop offset="1" stop-color="#B18B54"/></linearGradient>
+    <linearGradient id="maize" x1="308" y1="173" x2="390" y2="354" gradientUnits="userSpaceOnUse"><stop stop-color="#F9D66F"/><stop offset="1" stop-color="#D99B39"/></linearGradient>
+    <filter id="shade" x="54" y="399" width="406" height="64" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="11"/></filter>
+  </defs>
+  <ellipse cx="255" cy="426" fill="#4B4434" fill-opacity=".18" filter="url(#shade)" rx="152" ry="12"/>
+  <path d="M146 206h106l19 37 25 127c3 17-10 33-27 33H128c-17 0-30-16-27-33l26-127 19-37Z" fill="url(#sack)" stroke="#98774B" stroke-width="6"/>
+  <path d="M146 207c11-24 29-35 53-35s42 11 53 35m-107 8h106" stroke="#98774B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M134 300h131m-129 20h135" stroke="#F2E0B8" stroke-opacity=".75" stroke-width="5"/>
+  <path d="M160 285c8-12 17-12 25 0m7 0c8-12 17-12 25 0m7 0c8-12 17-12 25 0" stroke="#8A734E" stroke-width="4"/>
+  <path d="M326 180c-5 61 2 113 21 161m20-164c-7 62-2 113 16 155" stroke="#558253" stroke-width="9" stroke-linecap="round"/>
+  <path d="M300 241c-26-39-25-67 3-86 24 30 23 58-3 86Zm59-51c20-39 44-51 72-36-12 34-36 47-72 36Zm-2 105c-37-24-47-50-31-78 32 17 43 43 31 78Z" fill="#6C9A5E" stroke="#4C794A" stroke-width="4"/>
+  <path d="M326 186c-11 14-18 31-20 53-1 35 9 75 29 117 20-42 30-82 29-117-2-22-9-39-20-53-5-7-13-7-18 0Z" fill="url(#maize)" stroke="#B27D30" stroke-width="5"/>
+  <path d="M333 207v119m11-127v132m11-124v112" stroke="#F8E19A" stroke-width="5"/>
+  <path d="M344 161c-14-29-12-52 7-70 17 25 15 48-7 70Z" fill="#6F9B5D"/>
+  <path d="M110 405h321" stroke="#D4C39E" stroke-width="8" stroke-linecap="round"/>
+</svg>
