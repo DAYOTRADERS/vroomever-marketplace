@@ -13,7 +13,7 @@ export function subcategoryImage(categorySlug: string, name: string): string | u
     "bed-mattresses":"beds", "home-decor":"d-cor", "beverages-honey":"beverages",
     "horticulture-floriculture":"produce", "vet-agrovet":"agrovet-caretools",
     "ladies-spa":"salon-equipment", "men-spa":"salon-equipment", "ladies-salon":"salon-equipment",
-    "building-suppliers":"building-materials",
+    "building-suppliers":"building-supplies",
     "windows-vents":"building-materials",
     "livestock-poultry":"farm-animals", "shoes-clothing":"shoes",
     "aquaculture-apiculture":"farm-animals", "bees":"farm-animals"
