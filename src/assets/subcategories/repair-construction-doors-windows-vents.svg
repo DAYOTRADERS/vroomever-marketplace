@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="84" y1="247" x2="412" y2="437" gradientUnits="userSpaceOnUse"><stop stop-color="#D6D9D4"/><stop offset="1" stop-color="#858E8D"/></linearGradient>
+    <linearGradient id="roof" x1="67" y1="195" x2="438" y2="291" gradientUnits="userSpaceOnUse"><stop stop-color="#687982"/><stop offset="1" stop-color="#303E48"/></linearGradient>
+    <linearGradient id="glass" x1="143" y1="281" x2="346" y2="365" gradientUnits="userSpaceOnUse"><stop stop-color="#D7F2F4"/><stop offset=".48" stop-color="#82B5C1"/><stop offset="1" stop-color="#466D7B"/></linearGradient>
+    <linearGradient id="metal" x1="339" y1="112" x2="408" y2="234" gradientUnits="userSpaceOnUse"><stop stop-color="#F7F9F6"/><stop offset=".35" stop-color="#BFC8C7"/><stop offset=".7" stop-color="#687A7D"/><stop offset="1" stop-color="#E1E5E1"/></linearGradient>
+    <linearGradient id="duct" x1="221" y1="166" x2="286" y2="261" gradientUnits="userSpaceOnUse"><stop stop-color="#E8ECE8"/><stop offset="1" stop-color="#8D9998"/></linearGradient>
+    <filter id="shadow" x="48" y="406" width="423" height="65" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="11"/></filter>
+    <filter id="surface" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="2" seed="41" result="grain"/>
+      <feColorMatrix in="grain" type="saturate" values="0" result="mono"/>
+      <feComponentTransfer in="mono" result="softGrain"><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="softGrain" mode="soft-light" result="textured"/>
+      <feComposite in="textured" in2="SourceAlpha" operator="in"/>
+    </filter>
+  </defs>
+  <g filter="url(#surface)">
+    <ellipse cx="258" cy="435" fill="#26353A" fill-opacity=".2" filter="url(#shadow)" rx="158" ry="13"/>
+    <path d="M75 242 338 153l107 51-267 94-103-56Z" fill="url(#roof)" stroke="#37454D" stroke-width="6" stroke-linejoin="round"/>
+    <path d="m75 242 103 56v129L75 369V242Z" fill="#AEB7B3" stroke="#737E7E" stroke-width="5"/>
+    <path d="m178 298 267-94v137l-267 86V298Z" fill="url(#wall)" stroke="#727D7C" stroke-width="5" stroke-linejoin="round"/>
+    <path d="m90 232 248-84 91 45-251 88-88-49Z" fill="url(#roof)" stroke="#39474F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="m195 295 70-24v72l-70 23v-71Z" fill="url(#glass)" stroke="#596C70" stroke-width="7" stroke-linejoin="round"/>
+    <path d="m265 271 68-24v72l-68 24v-72Z" fill="url(#glass)" stroke="#596C70" stroke-width="7" stroke-linejoin="round"/>
+    <path d="m261 276 4 66m65-88 3 66" stroke="#E8F4F2" stroke-opacity=".8" stroke-width="5"/>
+    <path d="m346 255 69-24v119l-69 23V255Z" fill="#58646A" stroke="#3B484E" stroke-width="6" stroke-linejoin="round"/>
+    <path d="m356 265 48-17v93l-48 16v-92Z" fill="#775F4D" stroke="#C1B199" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="393" cy="310" r="3.5" fill="#E8C987"/>
+    <path d="m214 218 6-37c1-8 8-15 17-18l25-9c9-3 17 2 17 11v38l-65 22v-7Z" fill="url(#duct)" stroke="#75807F" stroke-width="5"/>
+    <path d="m222 188 52-18m-53 34 52-18m-52 34 52-18" stroke="#A3ADAA" stroke-width="4"/>
+    <path d="m345 208 8-41c4-19 18-31 34-32 19-1 35 14 38 35l5 31-45 16-40-9Z" fill="url(#metal)" stroke="#687679" stroke-width="5"/>
+    <path d="M351 180c4-24 15-37 34-39 19 2 31 16 35 39-12 13-22 19-35 22-13-3-23-9-34-22Z" fill="#D9DEDA" stroke="#778587" stroke-width="4"/>
+    <path d="M357 176c10-8 19-12 28-13 9 1 19 5 29 13m-58 11c10-8 19-12 29-13 10 1 20 5 30 13m-54 10c9-7 17-10 25-11 9 1 17 4 26 11m-43-32v39m17-42v45m17-42v39" stroke="#77868A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M381 137c-2-9-1-18 4-28 9 10 11 19 7 28m-31 8c-9-5-16-12-20-23 13 1 21 6 25 15m48-2c5-9 13-15 24-18-2 13-8 21-18 25" stroke="#E9EEEA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M355 205c12 7 21 11 31 12 11-2 21-6 34-13" stroke="#4E5C61" stroke-width="5" stroke-linecap="round"/>
+    <path d="m80 373 98 54m91-162 85-29" stroke="#E7E9E3" stroke-opacity=".55" stroke-width="4"/>
+    <path d="M87 265v94m13-88v94m13-87v94" stroke="#76817F" stroke-opacity=".48" stroke-width="3"/>
+  </g>
+</svg>
